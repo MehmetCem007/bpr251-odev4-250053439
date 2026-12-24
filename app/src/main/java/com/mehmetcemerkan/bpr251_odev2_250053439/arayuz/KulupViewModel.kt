@@ -116,6 +116,8 @@ class KulupViewModel(private val kulupDeposu: KulupDeposu) : ViewModel() {
     private fun firebaseHatasiniTurkceyeCevir(e: Exception): String {
         val msg = e.message ?: ""
         return when {
+            msg.contains("API key not valid", ignoreCase = true) || msg.contains("API_KEY_INVALID", ignoreCase = true) ->
+                "Firebase API anahtarı geçersiz. Gerçek Firebase projenizden indirdiğiniz google-services.json dosyasını projedeki app/ klasörüne yapıştırın."
             msg.contains("The email address is badly formatted", ignoreCase = true) -> "Geçersiz e-posta adresi biçimi."
             msg.contains("The email address is already in use", ignoreCase = true) -> "Bu e-postayla zaten bir hesap var."
             msg.contains("invalid-credential", ignoreCase = true) || msg.contains("wrong-password", ignoreCase = true) || msg.contains("user-not-found", ignoreCase = true) -> "E-posta ya da şifre hatalı."
