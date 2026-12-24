@@ -14,6 +14,7 @@ import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
+import androidx.compose.material.icons.filled.Person
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.FilterChip
@@ -36,8 +37,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.mehmetcemerkan.bpr251_odev2_250053439.KitapViewModel
+import com.mehmetcemerkan.bpr251_odev2_250053439.BuildConfig
 import com.mehmetcemerkan.bpr251_odev2_250053439.R
+import com.mehmetcemerkan.bpr251_odev2_250053439.arayuz.KitapViewModel
 import com.mehmetcemerkan.bpr251_odev2_250053439.bilesenler.KitapKarti
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -47,6 +49,7 @@ fun ListeEkrani(
     onKitapSecildi: (Int) -> Unit,
     onEkleTiklandi: () -> Unit,
     onKitapBulTiklandi: () -> Unit,
+    onKulupTiklandi: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val seciliTur by viewModel.seciliTurFlow.collectAsStateWithLifecycle()
@@ -71,6 +74,12 @@ fun ListeEkrani(
                         Icon(
                             imageVector = Icons.Default.Search,
                             contentDescription = stringResource(R.string.kitap_bul_buton)
+                        )
+                    }
+                    IconButton(onClick = onKulupTiklandi) {
+                        Icon(
+                            imageVector = Icons.Default.Person,
+                            contentDescription = stringResource(R.string.kulup_butonu)
                         )
                     }
                 },
@@ -98,15 +107,26 @@ fun ListeEkrani(
                 modifier = Modifier.fillMaxWidth(),
                 color = MaterialTheme.colorScheme.surfaceContainer
             ) {
-                Text(
-                    text = stringResource(R.string.oduy_kimlik),
-                    style = MaterialTheme.typography.bodySmall,
-                    textAlign = TextAlign.Center,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(12.dp)
-                )
+                        .padding(8.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    Text(
+                        text = stringResource(R.string.oduy_kimlik),
+                        style = MaterialTheme.typography.bodySmall,
+                        textAlign = TextAlign.Center,
+                        fontWeight = FontWeight.SemiBold,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                    Text(
+                        text = stringResource(R.string.surum_bilgisi, BuildConfig.VERSION_NAME, BuildConfig.VERSION_CODE),
+                        style = MaterialTheme.typography.labelSmall,
+                        textAlign = TextAlign.Center,
+                        color = MaterialTheme.colorScheme.outline
+                    )
+                }
             }
         }
     ) { paddingValues ->

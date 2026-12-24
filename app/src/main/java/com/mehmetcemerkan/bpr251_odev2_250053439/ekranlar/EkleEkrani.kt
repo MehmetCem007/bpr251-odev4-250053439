@@ -36,7 +36,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
-import com.mehmetcemerkan.bpr251_odev2_250053439.KitapViewModel
+import com.mehmetcemerkan.bpr251_odev2_250053439.arayuz.KitapViewModel
 import com.mehmetcemerkan.bpr251_odev2_250053439.R
 
 @OptIn(ExperimentalMaterial3Api::class)

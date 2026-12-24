@@ -50,7 +50,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
-import com.mehmetcemerkan.bpr251_odev2_250053439.KitapViewModel
+import com.mehmetcemerkan.bpr251_odev2_250053439.arayuz.KitapViewModel
 import com.mehmetcemerkan.bpr251_odev2_250053439.R
 import com.mehmetcemerkan.bpr251_odev2_250053439.ag.AramaDurumu
 import com.mehmetcemerkan.bpr251_odev2_250053439.ag.KitapSonucu

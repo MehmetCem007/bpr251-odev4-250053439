@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Kitaplığım</string>
-    <string name="oduy_kimlik">BPR251 Ödev 3 | Mehmet Cem Erkan | 250053439</string>
+    <string name="oduy_kimlik">BPR251 Ödev 4 | Mehmet Cem Erkan | 250053439</string>
+    <string name="surum_bilgisi">Sürüm %1$s (%2$d)</string>
     <string name="tumu">Tümü</string>
     <string name="kitap_ekle">Kitap Ekle</string>
     <string name="kitap_bul_buton">Kitap Bul</string>
+    <string name="kulup_butonu">Kitap Kulübü</string>
     <string name="ozet_metni">%1$d kitap · %2$d okundu · %3$d sayfa okundu</string>
     <string name="bos_liste">Bu seçimde kitap yok.</string>
     <string name="henuz_baslanmadi">Henüz başlanmadı</string>
@@ -35,7 +37,7 @@
     <string name="kitap_arama_label">Kitap veya Yazar Ara</string>
     <string name="ara">Ara</string>
     <string name="arama_bekliyor_mesaj">Arama yapmak için bir kitap veya yazar adı girin.</string>
-    <string name="sonuc_bulunamadi">Sonuç bulunamadı.</string>
+    <string name="sonuc_bulunamadi">Sonuc bulunamadı.</string>
     <string name="kitaplikta_var">✓ Kitaplığında</string>
     <string name="kitapliga_ekle">Kitaplığa Ekle</string>
     <string name="kitapliga_ekle_baslik">Kitaplığa Ekle</string>
@@ -48,4 +50,25 @@
     <string name="iptal">İptal</string>
     <string name="ekle">Ekle</string>
     <string name="diger">Diğer</string>
+
+    <!-- Ödev 4 Kitap Kulübü Metinleri -->
+    <string name="giris_kayit_baslik">Kitap Kulübü Giriş / Kayıt</string>
+    <string name="kulup_giris_aciklama">Kitap incelemelerini görmek ve paylaşmak için giriş yapın veya hesap oluşturun.</string>
+    <string name="eposta_label">E-posta</string>
+    <string name="sifre_label">Şifre</string>
+    <string name="hata_gecersiz_eposta">Lütfen geçerli bir e-posta adresi girin.</string>
+    <string name="hata_kisa_sifre">Şifre en az 6 karakter olmalıdır.</string>
+    <string name="giris_yap">Giriş Yap</string>
+    <string name="hesap_olustur">Hesap Oluştur</string>
+    <string name="cikis_yap">Çıkış Yap</string>
+    <string name="kulup_akisi_baslik">Kitap Kulübü</string>
+    <string name="henuz_inceleme_yok">Henüz inceleme paylaşılmamış. İlk incelemeyi sen paylaş!</string>
+    <string name="senin_incelemen">Senin İncelemen</string>
+    <string name="tarih_bilinmiyor">Tarih bilinmiyor</string>
+    <string name="inceleme_sil_baslik">İncelemeyi Sil</string>
+    <string name="inceleme_sil_mesaj">«%1$s» kitabına yaptığınız inceleme silinsin mi?</string>
+    <string name="inceleme_yaz_baslik">İnceleme Yaz</string>
+    <string name="yorumunuz_label">Kitap hakkındaki düşünceleriniz (10-300 karakter)</string>
+    <string name="karakter_sayaci">%1$d / 300 karakter</string>
+    <string name="kulupte_paylas">Kulüpte Paylaş</string>
 </resources>

@@ -1,0 +1,2 @@
+-keep class com.mehmetcemerkan.bpr251_odev2_250053439.veri.Inceleme { *; }
+-keepclassmembers class com.mehmetcemerkan.bpr251_odev2_250053439.veri.Inceleme { *; }

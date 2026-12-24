@@ -13,3 +13,12 @@ object EkleRota
 
 @Serializable
 object KitapBulRota
+
+@Serializable
+object GirisKayitRota
+
+@Serializable
+object KulupAkisiRota
+
+@Serializable
+data class IncelemeYazRota(val kitapAdi: String, val puan: Int)

@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">My Library</string>
-    <string name="oduy_kimlik">BPR251 Homework 3 | Mehmet Cem Erkan | 250053439</string>
+    <string name="oduy_kimlik">BPR251 Homework 4 | Mehmet Cem Erkan | 250053439</string>
+    <string name="surum_bilgisi">Version %1$s (%2$d)</string>
     <string name="tumu">All</string>
     <string name="kitap_ekle">Add Book</string>
     <string name="kitap_bul_buton">Find Books</string>
+    <string name="kulup_butonu">Book Club</string>
     <string name="ozet_metni">%1$d books · %2$d read · %3$d pages read</string>
     <string name="bos_liste">No books found in this selection.</string>
     <string name="henuz_baslanmadi">Not started yet</string>
@@ -48,4 +50,25 @@
     <string name="iptal">Cancel</string>
     <string name="ekle">Add</string>
     <string name="diger">Other</string>
+
+    <!-- Ödev 4 Kitap Kulübü Metinleri -->
+    <string name="giris_kayit_baslik">Book Club Login / Register</string>
+    <string name="kulup_giris_aciklama">Log in or create an account to view and share book reviews.</string>
+    <string name="eposta_label">Email</string>
+    <string name="sifre_label">Password</string>
+    <string name="hata_gecersiz_eposta">Please enter a valid email address.</string>
+    <string name="hata_kisa_sifre">Password must be at least 6 characters.</string>
+    <string name="giris_yap">Log In</string>
+    <string name="hesap_olustur">Create Account</string>
+    <string name="cikis_yap">Log Out</string>
+    <string name="kulup_akisi_baslik">Book Club</string>
+    <string name="henuz_inceleme_yok">No reviews shared yet. Be the first to review!</string>
+    <string name="senin_incelemen">Your Review</string>
+    <string name="tarih_bilinmiyor">Date unknown</string>
+    <string name="inceleme_sil_baslik">Delete Review</string>
+    <string name="inceleme_sil_mesaj">Delete your review for «%1$s»?</string>
+    <string name="inceleme_yaz_baslik">Write Review</string>
+    <string name="yorumunuz_label">Your thoughts on the book (10-300 characters)</string>
+    <string name="karakter_sayaci">%1$d / 300 characters</string>
+    <string name="kulupte_paylas">Share in Club</string>
 </resources>
